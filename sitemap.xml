@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ibrahimbukola.com/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ibrahimbukola.com/images/portfolio/hero-singing.jpg</image:loc>
+      <image:caption>Ibrahim Bukola Bilikis singing into a microphone on stage</image:caption>
+      <image:title>Ibrahim Bukola Bilikis</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ibrahimbukola.com/images/portfolio/portrait-event.jpg</image:loc>
+      <image:caption>Ibrahim Bukola Bilikis performing at an event</image:caption>
+      <image:title>Ibrahim Bukola Bilikis — Backup Singer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ibrahimbukola.com/images/portfolio/portrait-beret.jpg</image:loc>
+      <image:caption>Ibrahim Bukola Bilikis in blue beret and sunflower dress</image:caption>
+      <image:title>Ibrahim Bukola Bilikis — Vocalist</image:title>
+    </image:image>
+  </url>
+</urlset>
